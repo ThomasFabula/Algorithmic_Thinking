@@ -66,6 +66,7 @@ neue disruptive Wege zugehen.
 - https://de.wikipedia.org/wiki/Ulrich_Trottenberg
 - https://www.mi.uni-koeln.de/main/Alle/Personen/Lehrkoerper_Mitarbeiter/Mitarbeiter_alphabetisch/Trottenberg,Ulrich/index.php
 - https://interscience-akademie.de/profil_bt/
+- https://im-pulse.info/
 - https://de.wikipedia.org/wiki/Jean_P%C3%BCtz
 - https://mathedidaktik.uni-koeln.de/mitarbeiterinnen/prof-dr-inge-schwank
 - https://x.com/TFConsult

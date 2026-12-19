@@ -102,3 +102,7 @@ neue disruptive Wege zugehen.
 - https://www.youtube.com/shorts/XTB3Nv_wsic
 - https://www.instagram.com/p/DQP0AeejMub/
 - tbd
+
+## Further information
+- https://interscience-akademie.de/wp-content/uploads/2026/12/state_of_AI_SCAI-Cafe_talk_nov26.pdf
+  

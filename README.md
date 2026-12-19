@@ -107,4 +107,9 @@ neue disruptive Wege zugehen.
 ## Further information
 From Next-Token Prediction to Recursive Self-Improvement: Algorithmic Thinking is Key to understanding the future of AI. Algorithmic Perspectives on the Situation and Future of AI – Insights from a talk given at the Fraunhofer Institute SCAI by Ulrich Trottenberg and Bernhard Thomas (InterScience-Akademie für Algorithmik and im.pulse – IT Management Consulting), November 2026. The original presentation (mostly in German) is augmented by notes from the actual talk (banners at the bottom).
 - https://interscience-akademie.de/wp-content/uploads/2026/12/state_of_AI_SCAI-Cafe_talk_nov26.pdf
-  
+
+Zur Zukunft einer durch KI geprägten Welt – aus algorithmischer Sicht – Folge 2
+von Ulrich Trottenberg und Bernhard Thomas – Juni 2026
+- https://interscience-akademie.de/2026/09/13/dialog-leistungsspruenge-in-der-ki-prozessoren-oder-algorithmen/
+
+

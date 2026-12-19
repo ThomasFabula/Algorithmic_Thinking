@@ -112,4 +112,8 @@ Zur Zukunft einer durch KI geprägten Welt – aus algorithmischer Sicht – Fol
 von Ulrich Trottenberg und Bernhard Thomas – Juni 2026
 - https://interscience-akademie.de/2026/09/13/dialog-leistungsspruenge-in-der-ki-prozessoren-oder-algorithmen/
 
+Dialog: Über die Zukunft einer durch KI geprägten Welt - aus algorithmischer Sicht
+- https://interscience-akademie.de/2025/12/05/dialog-ueber-die-zukunft-einer-durch-ki-gepraegten-welt-aus-algorithmischer-sicht/
+
+
 
